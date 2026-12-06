@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms synthetic_prion_propagate_reentrancy_blocked
+#print axioms synthetic_prion_propagate_underpaid_rejected
+#print axioms synthetic_prion_propagate_zero_owner_rejected
+#print axioms synthetic_prion_propagate_mint_preserves_cap
+#print axioms synthetic_prion_propagate_mint_conserves_supply_diff
+end LeanVerify
